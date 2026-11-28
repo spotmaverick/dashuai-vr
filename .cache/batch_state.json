@@ -1,0 +1,668 @@
+{
+ "louvre_01": {
+  "level": "l3",
+  "pad": false,
+  "face": 2610,
+  "done": true,
+  "w": 10440,
+  "secs": 44
+ },
+ "xisha_01": {
+  "level": "l3",
+  "pad": false,
+  "face": 3200,
+  "done": true,
+  "w": 12800,
+  "secs": 48
+ },
+ "shengjiaba_01": {
+  "error": "l1 取不到，两种命名都试过了",
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 30
+ },
+ "shengjiaba_02": {
+  "error": "l1 取不到，两种命名都试过了",
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 30
+ },
+ "palau_bluehole_01": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 122
+ },
+ "palau_bluehole_02": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 85
+ },
+ "palau_bluehole_03": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 120
+ },
+ "palau_bluehole_04": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 128
+ },
+ "palau_malakar_01": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 122
+ },
+ "palau_malakar_02": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 124
+ },
+ "palau_malakar_03": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 122
+ },
+ "palau_malakar_04": {
+  "level": "l4",
+  "pad": true,
+  "face": 6400,
+  "done": true,
+  "w": 16384,
+  "secs": 89
+ },
+ "palau_channel_01": {
+  "level": "l4",
+  "pad": true,
+  "face": 5760,
+  "done": true,
+  "w": 16384,
+  "secs": 121
+ },
+ "palau_channel_02": {
+  "level": "l4",
+  "pad": true,
+  "face": 5760,
+  "done": true,
+  "w": 16384,
+  "secs": 121
+ },
+ "palau_channel_03": {
+  "level": "l4",
+  "pad": true,
+  "face": 5760,
+  "done": true,
+  "w": 16384,
+  "secs": 113
+ },
+ "palau_channel_04": {
+  "level": "l4",
+  "pad": true,
+  "face": 5760,
+  "done": true,
+  "w": 16384,
+  "secs": 116
+ },
+ "redang_01": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 100
+ },
+ "redang_02": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 95
+ },
+ "redang_03": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 7/486"
+ },
+ "redang_04": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 84
+ },
+ "redang_05": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 105
+ },
+ "redang_06": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 101
+ },
+ "redang_07": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 122
+ },
+ "redang_08": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 82
+ },
+ "redang_09": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 100
+ },
+ "redang_10": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 1/486"
+ },
+ "redang_11": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 71/486"
+ },
+ "redang_12": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 99
+ },
+ "redang_13": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 5/486"
+ },
+ "redang_14": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 100
+ },
+ "redang_15": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 104
+ },
+ "redang_16": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 102
+ },
+ "redang_17": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 109
+ },
+ "redang_18": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 102
+ },
+ "redang_19": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 99
+ },
+ "redang_20": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 106
+ },
+ "redang_21": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 105
+ },
+ "redang_22": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 123
+ },
+ "redang_23": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 104
+ },
+ "redang_24": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 151
+ },
+ "redang_25": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 20/486"
+ },
+ "redang_26": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 101
+ },
+ "redang_27": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 19/486"
+ },
+ "redang_28": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 8/486"
+ },
+ "redang_29": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "done": true,
+  "w": 16384,
+  "secs": 104
+ },
+ "redang_30": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 8/486"
+ },
+ "redang_31": {
+  "level": "l3",
+  "pad": true,
+  "face": 2228,
+  "done": true,
+  "w": 8912,
+  "secs": 39
+ },
+ "redang_32": {
+  "level": "l3",
+  "pad": true,
+  "face": 2228,
+  "error": "切片缺 42/150"
+ },
+ "redang_33": {
+  "level": "l4",
+  "pad": true,
+  "face": 4456,
+  "error": "切片缺 17/486"
+ },
+ "redang_34": {
+  "level": "l3",
+  "pad": true,
+  "face": 2228,
+  "done": true,
+  "w": 8912,
+  "secs": 33
+ },
+ "manhattan_01": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 35
+ },
+ "manhattan_02": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 40
+ },
+ "manhattan_03": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 35
+ },
+ "manhattan_04": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 34
+ },
+ "manhattan_05": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 36
+ },
+ "manhattan_06": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 35
+ },
+ "manhattan_07": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 37
+ },
+ "manhattan_08": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 33
+ },
+ "manhattan_09": {
+  "error": "l1 取不到，两种命名都试过了"
+ },
+ "manhattan_10": {
+  "error": "l1 取不到，两种命名都试过了"
+ },
+ "shanghai_01": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 94
+ },
+ "shanghai_02": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 98
+ },
+ "shanghai_03": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 103
+ },
+ "shanghai_04": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 102
+ },
+ "shanghai_05": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 102
+ },
+ "shanghai_06": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 105
+ },
+ "shanghai_07": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 104
+ },
+ "shanghai_08": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 105
+ },
+ "shanghai_09": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 114
+ },
+ "shanghai_10": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 111
+ },
+ "shanghai_11": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 110
+ },
+ "shanghai_12": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 98
+ },
+ "shanghai_13": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 105
+ },
+ "shanghai_14": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 96
+ },
+ "shanghai_15": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 95
+ },
+ "shanghai_16": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 94
+ },
+ "shanghai_17": {
+  "level": "l3",
+  "pad": false,
+  "face": 4352,
+  "done": true,
+  "w": 16384,
+  "secs": 96
+ },
+ "london_01": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 38
+ },
+ "london_02": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 40
+ },
+ "london_03": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 41
+ },
+ "london_04": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 40
+ },
+ "london_05": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 42
+ },
+ "london_06": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 41
+ },
+ "london_07": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 42
+ },
+ "london_08": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 42
+ },
+ "london_09": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 42
+ },
+ "london_10": {
+  "level": "l3",
+  "pad": false,
+  "face": 2560,
+  "done": true,
+  "w": 10240,
+  "secs": 42
+ },
+ "bfvkthdbdf9_01": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 31
+ },
+ "2cvkb98m529_01": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 31
+ },
+ "1dakuy1l7f9_01": {
+  "face": 2500,
+  "done": true,
+  "w": 10000,
+  "secs": 32
+ }
+}

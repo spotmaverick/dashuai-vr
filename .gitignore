@@ -1,0 +1,103 @@
+# ---------------------------------------------------------------------------
+# 大帅VR · Git 忽略规则
+#
+# 目标：仓库里只放「能重新构建出 APK 的东西」——源码、项目配置、工具脚本、文档。
+# 构建产物（APK / Library / 大图）不进仓库：
+#   · app/apk/ 实测 20 GB（40 多个历史版本，单个 1.5 GB），推上去既慢又浪费；
+#   · PANO_VR/Library 是 Unity 缓存，每台机器都会重新生成；
+#   · 大图备份在 .bundled_panos_backup/，属于构建输入产物，不是源码。
+# ---------------------------------------------------------------------------
+
+# ---- Unity 生成物
+**/Library/
+**/Temp/
+**/Obj/
+**/Logs/
+**/UserSettings/
+**/.vs/
+**/.idea/
+**/*.csproj
+**/*.sln
+**/*.user
+**/*.pidb
+**/*.opendb
+**/*.booproj
+
+# ---- 构建输出（APK 由 PanoSetup.BuildAll 生成，不入库）
+**/Build/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# ---- 大体积图片 / 全景素材（由 tools/ 下的脚本再生成）
+.bundled_panos_backup/
+**/pano/
+**/panos/
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.tif
+**/*.tiff
+**/*.exr
+**/*.hdr
+**/*.mp4
+**/*.mov
+**/*.ply
+
+# 例外：docs/ 里的小截图是文档的一部分，保留
+!docs/**/*.png
+!docs/**/*.jpg
+
+# ---- Python / 编辑器缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# ---- 本地工作日志与私有笔记（不属于源码）
+.workbuddy/memory/
+
+# ---- 本地运行产物
+uploads/
+certs/
+*.log
+tune.txt
+pointer_axis.txt
+tex_tier.txt
+
+# ---- 其他独立工程（本仓库只收大帅VR / PANO_VR）
+#      工作区里还有几套独立工程，各自有独立仓库，一律不入本仓库。
+PANO_NATIVE/
+720yun-pico/
+720yun-g2-adaptation/
+pico-vr-browser/
+*_VR/
+!PANO_VR/
+
+# ---- 工作区内的另一个独立项目（与大帅VR 无关，仅保留在本地）
+#      该项目的站点与工具链留在工作区正常使用，但不入库。
+app/index.html
+app/app.js
+app/style.css
+app/manifest.json
+app/data/
+app/golf/
+app/vendor/
+app/vr/
+assets/
+*.app/
+tools/tour_shots.py
+docs/shots/
+docs/cmp_bund_l3_vs_8k.jpg
+
+# ---- 设备调试日志（含运行时场景名，属于临时产物）
+tools/view_all.txt
+tools/g2_pull/
+
+# ---- 用户素材清单与抓取计划（含具体作品/景点信息，不入库）
+tools/720yun/panos.config.json
+tools/720yun/plan_720yun.json

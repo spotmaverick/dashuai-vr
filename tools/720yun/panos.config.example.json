@@ -1,0 +1,28 @@
+{
+  "_comment": [
+    "大帅VR · 素材清单模板。",
+    "复制为 panos.config.json 后填入你自己的内容，该文件已被 .gitignore 排除，不会入库。",
+    "仓库不附带任何全景图与景点名 —— 看什么由使用者自己决定。",
+    "请确保你导入的素材有权使用：自拍自建、已获授权，或开放许可。"
+  ],
+
+  "scenes": [
+    {
+      "slug": "my_scene_01",
+      "title": "场景显示名（自己填）",
+      "note": "一句话说明，可留空",
+      "group": "分组名，可留空",
+      "master": "master/my_scene_01.jpg",
+      "tiers": [8192, 4096, 1024]
+    }
+  ],
+
+  "batch_links": [
+    "https://www.720yun.com/t/xxxxxxxxxxx"
+  ],
+
+  "aliases": {
+    "_comment": "720yun 作品 ID → [文件前缀, 显示名]。不填则用作品自带的标题。",
+    "xxxxxxxxxxx": ["my_prefix", "批量作品显示名"]
+  }
+}

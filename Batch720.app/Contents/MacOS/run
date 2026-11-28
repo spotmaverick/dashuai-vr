@@ -1,0 +1,21 @@
+#!/bin/bash
+# 720yun 批量抓图：由 LaunchServices 启动，生命周期独立于 WorkBuddy 与终端会话。
+# 之前的 nohup 版本在 shell 退出时就被回收了，跑到一半无声无息地没了。
+BASE="/Users/wangguan/WorkBuddy/2026-11-20-13-08-15"
+PY="/Users/wangguan/.workbuddy/binaries/python/versions/3.13.12/bin/python3"
+cd "$BASE" || exit 1
+
+if /usr/bin/pgrep -f "batch_720yun.py" >/dev/null 2>&1; then
+    echo "[$(date '+%F %T')] 已有实例在跑，跳过启动" >> "$BASE/.batch.log"
+    exit 0
+fi
+
+echo "[$(date '+%F %T')] 启动 pid=$$" >> "$BASE/.batch.log"
+
+# 干净环境：WorkBuddy 会往 PYTHONPATH 注入 broker shim，脱离后 open() 全报
+# _BrokerProtocolError。env -i 清掉它，直接指定带 PIL/numpy 的解释器。
+exec /usr/bin/env -i \
+    HOME="$HOME" \
+    PATH="/usr/bin:/bin:/usr/sbin:/sbin" \
+    LANG="zh_CN.UTF-8" \
+    "$PY" -u "$BASE/tools/720yun/batch_720yun.py" >> "$BASE/.batch.log" 2>&1

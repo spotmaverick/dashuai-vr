@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0b1310">
+<title>720云 · PICO G2 4K Plus 适配版</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: #eef2ea;
+    font: 15px/1.75 -apple-system, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    background: radial-gradient(120% 90% at 50% 25%, #0e1a14, #050807 70%);
+    padding: 26px 18px 50px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 22px; font-weight: 500; letter-spacing: .08em; margin: 0 0 4px; }
+  h1 span { color: #c9a96a; }
+  .sub { color: #8f9a92; font-size: 12px; letter-spacing: .06em; margin: 0 0 20px; }
+  .card { background: rgba(10,16,13,.86); border: 1px solid rgba(238,242,234,.12);
+          border-radius: 6px; padding: 24px 22px; }
+  a.dl { display: block; text-align: center; background: #8c6f3c; color: #0d100c;
+         text-decoration: none; font-weight: 600; padding: 16px; border-radius: 3px;
+         letter-spacing: .18em; font-size: 14px; }
+  a.dl:active { background: #a5854a; }
+  .meta { color: #7b8a80; font-size: 12px; margin: 12px 0 0; line-height: 1.9; }
+  h2 { font-size: 14px; font-weight: 600; letter-spacing: .1em; color: #c9a96a;
+       margin: 26px 0 8px; }
+  p, li { font-size: 13px; color: #b9c4b2; }
+  ul { padding-left: 18px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  code { background: rgba(201,169,106,.1); padding: 1px 5px; border-radius: 3px;
+         font-family: Menlo, Consolas, monospace; font-size: 12px; color: #ffe9b0; }
+  .warn { border-left: 3px solid #b06a4a; background: rgba(176,106,74,.12);
+          padding: 12px 14px; border-radius: 4px; margin-top: 8px; }
+  .warn p { margin: 0; color: #e4c3b0; }
+  .ok { border-left: 3px solid #4c8c5a; background: rgba(76,140,90,.1);
+        padding: 12px 14px; border-radius: 4px; margin-top: 8px; }
+  .ok p { margin: 0; color: #c3e6cc; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12.5px; }
+  td, th { text-align: left; padding: 7px 8px; border-bottom: 1px solid rgba(238,242,234,.08); }
+  th { color: #8f9a92; font-weight: 500; }
+  td { color: #cbd5c5; }
+  .back { display: inline-block; margin-top: 22px; color: #c9a96a; font-size: 12px;
+          text-decoration: none; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>720<span>云</span> · PICO G2 4K Plus 适配版</h1>
+  <p class="sub">官方 5.1.0 客户端 · 改包适配 Android 8.1 · 2026-11-23</p>
+
+  <div class="card">
+    <a class="dl" href="./720yun-5.1.0-g2.apk" download>下载安装包 600 MB</a>
+    <p class="meta">
+      包名 <code>com.seven.two.zero.yun</code> · 版本 5.1.0 · minSdk 26 / targetSdk 32 · ARM64<br>
+      改的是官方 APK 本身。签名用的是我们自己的证书（<code>CN=Pano Pico Build</code>），
+      与官方签名不同，<b>不能覆盖官方版</b>，要先把官方版卸载。
+    </p>
+  </div>
+
+  <h2>为什么官方版装不上</h2>
+  <p>官方 5.1.0 是按 Android 10 构建的，G2 4K Plus 是 Android 8.1（API 27），三层阻断叠在一起：</p>
+  <table>
+    <tr><th>项</th><th>官方包</th><th>G2 上限</th></tr>
+    <tr><td>minSdkVersion</td><td>29</td><td>27</td></tr>
+    <tr><td>dex 格式</td><td>039</td><td>038</td></tr>
+    <tr><td>框架 API 依赖</td><td>按 29 编译</td><td>27</td></tr>
+  </table>
+
+  <h2>这次改了什么</h2>
+  <ul>
+    <li><b>minSdk 29 → 26</b>，安装器不再拒绝。</li>
+    <li><b>dex 039 → 038</b>（8 个 dex）：Android 8.x 的 ART 只认到 038；
+        魔数落在 dex 自带的 SHA-1 与 Adler-32 覆盖区里，两个校验和都重算了。</li>
+    <li><b>935 处字节码补丁</b>——这才是「一开就闪退」的真正原因。
+        R8 在 minSdk=29 的前提下把 <code>Build.VERSION.SDK_INT &gt;= 29</code> 折叠成恒真，
+        把 AndroidX / Flutter 里给低版本准备的分支整个删掉了。补丁分三类：
+      <ul>
+        <li><b>换用 API 27 的实现</b>（27 处）：AndroidX 的版本适配类
+            <code>$ApiNNImpl</code> / <code>$ImplNN</code> 在 dex 里其实还留着低版本分支，
+            把调用点指回 <code>Impl21</code> / <code>Impl20</code> 那一档，
+            行为和 AndroidX 当年在 API 21 上跑的一模一样。
+            典型的是 <code>WindowInsetsCompat</code> ——它在 API 29+ 用
+            <code>WindowInsets.getInsets(Type)</code>，在 8.1 上没有这个 API。</li>
+        <li><b>整段方法体置空</b>（902 处）：方法里用了 API 28/29 才有的类型或方法，
+            在 8.1 上无解，只能让它返回空值而不是崩。</li>
+        <li><b>手写等价实现</b>（6 处）：<code>android.os.Handler.createAsync()</code>
+            （API 28）改成 <code>new Handler(looper)</code>。</li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="ok">
+    <p>所有改动都是<b>等长替换</b>：字节码长度不变、dex 内部偏移一个字节都不动，
+       8 个 dex 全部通过 <code>dexdump</code> 结构校验，
+       真机上<b>已能正常启动到首页、不再闪退</b>。</p>
+  </div>
+
+  <h2>安装</h2>
+  <ul>
+    <li>头显浏览器打开 <code>http://192.168.1.21:8000/apk/720yun/</code>，下载后从通知栏 / 文件管理器安装。</li>
+    <li>提示「未知来源」就允许本次安装。</li>
+    <li>设备上若已有官方版（签名不同），<b>先卸载再装</b>。</li>
+    <li>有 adb 的话更省事：<code>adb install -r -t 720yun-5.1.0-g2.apk</code></li>
+  </ul>
+
+  <div class="warn">
+    <p><b>当前状态：已在 PICO G2 4K Plus（Android 8.1）真机上启动成功、不再闪退</b>，
+       进程稳定运行、Flutter 引擎与 EGL 上下文均已正常初始化、首页控件已加载。
+       但注意：PICO 的显示合成走自有通道，<code>adb screencap</code> / <code>screenrecord</code>
+       抓不到画面内容（截出来是纯黑），所以<b>画面效果需要你戴上头显亲眼确认</b>。
+       如果界面有异常或某个功能点不开，把 logcat 里的 FATAL EXCEPTION 段落发过来即可定位。</p>
+  </div>
+
+  <h2>已知限制</h2>
+  <ul>
+    <li>重新签名 ⇒ 微信 / QQ 登录、账号校验大概率失效；应用内检查更新也用不了。</li>
+    <li>原生库有 12 个按 API 28 编译（含 <code>libflutter.so</code>），
+        其中 <code>libflutter.so</code> 实测能在 8.1 上加载，其余按需触发。</li>
+    <li>API 29+ 才有的功能（气泡通知、AppComponentFactory 等）在 8.1 上本来就没有，
+        改包只是让程序不再因为它们崩掉。</li>
+  </ul>
+
+  <a class="back" href="../">← 返回安装包目录</a>
+</div>
+</body>
+</html>
